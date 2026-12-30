@@ -1,0 +1,8 @@
+{
+  "name": "Smartspace LMS - Integrated Library",
+  "description": "A digital platform combining learning content and library services for Grade 9 to 12 students. Features a full-stack architecture with React and Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
